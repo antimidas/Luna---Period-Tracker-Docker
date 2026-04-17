@@ -1,0 +1,9 @@
+.git
+.env
+*.bak
+node_modules
+/nginx
+/db
+/ha-config
+README.md
+docker-compose.yml

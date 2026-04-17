@@ -112,6 +112,22 @@ Then: **Developer Tools → YAML → Check Configuration → Restart**
 2. Paste contents of `ha-config/lovelace-card.yaml`
 3. Replace `TRACKER_HOST` with your server's IP
 
+### 10. Embed index views directly in iframes
+
+The app supports direct iframe embedding of specific views from the main index page.
+
+Use these routes in Home Assistant webpage cards:
+- `http://YOUR_SERVER_IP/calendar`
+- `http://YOUR_SERVER_IP/log-day`
+- `http://YOUR_SERVER_IP/cycle-overview`
+
+If you use token-based embed auth, append the token query string:
+- `http://YOUR_SERVER_IP/calendar?token=YOUR_EMBED_TOKEN`
+- `http://YOUR_SERVER_IP/log-day?token=YOUR_EMBED_TOKEN`
+- `http://YOUR_SERVER_IP/cycle-overview?token=YOUR_EMBED_TOKEN`
+
+These are purpose-built embed routes from the same frontend and are intended to be used directly inside iframes.
+
 ---
 
 ## API Reference

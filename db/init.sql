@@ -1,12 +1,9 @@
 -- Period Tracker Database Schema
+-- Used by the Docker image. The DB user/password are set via environment
+-- variables in docker-compose.yml; MariaDB creates the DB automatically via
+-- MARIADB_DATABASE. This file only needs to create tables.
 
-CREATE DATABASE IF NOT EXISTS period_tracker;
 USE period_tracker;
-
--- Create app user
-CREATE USER IF NOT EXISTS 'tracker'@'localhost' IDENTIFIED BY 'changeme_tracker';
-GRANT ALL PRIVILEGES ON period_tracker.* TO 'tracker'@'localhost';
-FLUSH PRIVILEGES;
 
 -- App users table
 CREATE TABLE IF NOT EXISTS users (
